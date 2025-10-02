@@ -1,3 +1,5 @@
 Olá, mundo. Eu me chamo Cristiano. Tudo bem com vocês?
 Estou estudando métodos computacionais, espero desenvolver competencias mínimas para desenvolver ferramentas que me permitam manusear o Linux.
+Neste momento, estou aprendendo como manusear o GitHub a partir do terminal do Linux. Esta experiência está sendo muito gratificante. 
+Estou muito com que ainda posso aprender.
 
